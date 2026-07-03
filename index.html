@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CareerHub</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Poppins,sans-serif;
+}
+
+body{
+background:url("https://png.pngtree.com/background/20230527/original/pngtree-office-with-a-laptop-on-a-desk-picture-image_2764747.jpg") center/cover no-repeat;
+height:100vh;
+}
+
+.overlay{
+width:100%;
+height:100vh;
+background:rgba(0, 0, 0, 0.977);
+}
+
+nav{
+width:90%;
+margin:auto;
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:25px 0;
+color:#fff;
+}
+
+.logo{
+font-size:32px;
+font-weight:700;
+color:#00fff2;
+}
+
+nav ul{
+display:flex;
+list-style:none;
+gap:30px;
+}
+
+nav a{
+text-decoration:none;
+color:#fff;
+font-size:15px;
+}
+
+.btn{
+padding:10px 20px;
+background:#31c9d1;
+border-radius:5px;
+}
+
+.hero{
+width:90%;
+margin:auto;
+height:80vh;
+display:flex;
+align-items:center;
+justify-content:space-between;
+}
+
+.left{
+width:50%;
+color:#00fff2;
+}
+
+.left h1{
+font-size:65px;
+line-height:1.1;
+margin-bottom:20px;
+}
+
+.left p{
+font-size:18px;
+color:#ffffff;
+margin-bottom:35px;
+}
+
+.search{
+background:#ffffff;
+padding:20px;
+border-radius:10px;
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:15px;
+max-width:650px;
+}
+
+.search input,
+.search select{
+padding:15px;
+border:1px solid #ddd;
+border-radius:5px;
+font-size:15px;
+outline:none;
+}
+
+.search button{
+grid-column:1/3;
+padding:15px;
+background:#00b3ff;
+border:none;
+color:#fff;
+font-size:18px;
+border-radius:5px;
+cursor:pointer;
+}
+
+.right{
+width:35%;
+display:flex;
+justify-content:center;
+}
+
+.card{
+background:#ffffff;
+padding:35px;
+border-radius:15px;
+width:300px;
+text-align:center;
+}
+
+.card h2{
+color:#000000;
+margin-bottom:15px;
+}
+
+.card p{
+color:#000000;
+margin-bottom:20px;
+}
+
+.card button{
+padding:12px 30px;
+background:#00d0ff;
+border:none;
+color:#ffffff;
+border-radius:5px;
+cursor:pointer;
+}
+
+@media(max-width:900px){
+
+.hero{
+flex-direction:column;
+justify-content:center;
+text-align:center;
+gap:40px;
+}
+
+.left{
+width:100%;
+}
+
+.right{
+width:100%;
+}
+
+.search{
+grid-template-columns:1fr;
+}
+
+.search button{
+grid-column:auto;
+}
+
+nav{
+flex-direction:column;
+gap:20px;
+}
+
+nav ul{
+flex-wrap:wrap;
+justify-content:center;
+}
+
+.left h1{
+font-size:45px;
+}
+
+}
+</style>
+
+</head>
+<body>
+
+<div class="overlay">
+
+<nav>
+
+<div class="logo">CareerHub</div>
+
+<ul>
+<li><a href="#">Home</a></li>
+<li><a href="#">Jobs</a></li>
+<li><a href="#">Companies</a></li>
+<li><a href="#">Candidates</a></li>
+<li><a href="#">About</a></li>
+</ul>
+
+<a href="#" class="btn">Post Job</a>
+
+</nav>
+
+<section class="hero">
+
+<div class="left">
+
+<h1>Discover Your Dream Career Today</h1>
+
+<p>Search thousands of jobs from trusted companies and take the next step in your professional journey.</p>
+
+<div class="search">
+
+<input type="text" placeholder="Job title">
+
+<select>
+<option>Category</option>
+<option>Developer</option>
+<option>Designer</option>
+<option>Marketing</option>
+</select>
+
+<input type="text" placeholder="Location">
+
+<select>
+<option>Experience</option>
+<option>Fresher</option>
+<option>1-3 Years</option>
+<option>3+ Years</option>
+</select>
+
+<button>Search Jobs</button>
+
+</div>
+
+</div>
+
+<div class="right">
+
+<div class="card">
+
+<h2>10,000+</h2>
+
+<p>Active job openings from top companies around the world.</p>
+
+<button>Explore Now</button>
+
+</div>
+
+</div>
+
+</section>
+
+</div>
+
+</body>
+</html>
